@@ -7,4 +7,11 @@ class AppStrings {
 
   static const String lightMode = 'Switch to light mode';
   static const String darkMode = 'Switch to dark mode';
+
+  static const String availableBalance = 'Available balance';
+  static const String updatedJustNow = 'Updated just now';
+  static const String showBalance = 'Show balance';
+  static const String hideBalance = 'Hide balance';
+  static const String hiddenBalance = '••••••';
+  static const String balanceHidden = 'Balance hidden';
 }

@@ -3,14 +3,29 @@ import 'package:material_ui/material_ui.dart';
 import '../../constants/app_spacing.dart';
 import '../../constants/app_strings.dart';
 import 'widgets/dashboard_header.dart';
+import 'widgets/balance_card.dart';
 
-class DashboardScreen extends StatelessWidget {
+class DashboardScreen extends StatefulWidget {
   final VoidCallback onThemeChanged;
 
   const DashboardScreen({
     super.key,
     required this.onThemeChanged,
   });
+
+  @override
+  State<DashboardScreen> createState() =>
+      _DashboardScreenState();
+}
+
+class _DashboardScreenState extends State<DashboardScreen> {
+  bool isBalanceVisible = true;
+
+  void toggleBalanceVisibility() {
+    setState(() {
+      isBalanceVisible = !isBalanceVisible;
+    });
+  }
 
   String getGreeting() {
     final hour = DateTime.now().hour;
@@ -36,10 +51,19 @@ class DashboardScreen extends StatelessWidget {
           ),
           children: [
             DashboardHeader(
-              customerName: 'Panashe',
+             customerName: 'Panashe',
               initials: 'PE',
               greeting: getGreeting(),
-              onThemeChanged: onThemeChanged,
+              onThemeChanged: widget.onThemeChanged,
+            ),
+
+            const SizedBox(height: AppSpacing.xl),
+
+            BalanceCard(
+              currency: 'USD',
+              amount: '1,240.50',
+              isBalanceVisible: isBalanceVisible,
+              onVisibilityChanged: toggleBalanceVisibility,
             ),
           ],
         ),
