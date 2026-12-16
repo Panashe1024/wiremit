@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/foundation.dart';
+import 'package:wire/screens/identity/liveness_screen.dart';
 
 import '../../constants/app_dimensions.dart';
 import '../../constants/app_spacing.dart';
@@ -92,15 +93,13 @@ class _DashboardScreenState extends State<DashboardScreen> {
     });
   }
 
-  void startVerification() {
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text(
-          AppStrings.verificationUnavailable,
-        ),
-      ),
-    );
-  }
+ void startVerification() {
+  Navigator.of(context).push<bool>(
+    MaterialPageRoute(
+      builder: (context) => const LivenessScreen(),
+    ),
+  );
+}
 
   void manageCard() {
     ScaffoldMessenger.of(context).showSnackBar(

@@ -12,5 +12,8 @@ class AppDimensions {
   static const double avatarRadius = 24.0;
 
   static const double cardPreviewWidth = 56.0;
- static const double cardPreviewHeight = 40.0;
+  static const double cardPreviewHeight = 40.0;
+
+  static const double cameraFrameWidth = 180.0;
+  static const double cameraFrameHeight = 240.0;
 }
