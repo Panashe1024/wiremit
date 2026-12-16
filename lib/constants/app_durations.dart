@@ -1,0 +1,9 @@
+class AppDurations {
+  static const Duration animation = Duration(
+    milliseconds: 200,
+  );
+
+  static const Duration cardDetailsVisibility = Duration(
+    seconds: 30,
+  );
+}
