@@ -18,4 +18,19 @@ class AppStrings {
   static const String verifyIdentity = 'Verify your identity to unlock your card';
   static const String start = 'Start';
   static const String verificationUnavailable = 'Identity verification is not available yet.';
+
+  static const String yourCard = 'Your card';
+  static const String manage = 'Manage';
+  static const String notInWallet = 'Not in wallet';
+  static const String inWallet = 'In wallet';
+  static const String maskedCardPrefix = '****';
+  static const String cardManagementUnavailable ='Card management is not available yet.';
+
+  static const String recentActivity = 'Recent activity';
+  static const String seeAll = 'See all';
+  static const String pending = 'Pending';
+  static const String paid = 'Paid';
+  static const String failed = 'Failed';
+  static const String cancelled = 'Cancelled';
+  static const String activityUnavailable = 'Full activity history is not available yet.';
 }

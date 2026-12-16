@@ -10,4 +10,7 @@ class AppDimensions {
   static const double iconStroke = 1.5;
 
   static const double avatarRadius = 24.0;
+
+  static const double cardPreviewWidth = 56.0;
+ static const double cardPreviewHeight = 40.0;
 }
