@@ -10,6 +10,7 @@ import 'widgets/card_tile.dart';
 import '../../enums/activity_status.dart';
 import '../../models/activity.dart';
 import 'widgets/activity_tile.dart';
+import 'widgets/dashboard_navigation.dart';
 
 class DashboardScreen extends StatefulWidget {
   final VoidCallback onThemeChanged;
@@ -83,6 +84,30 @@ void seeAllActivities() {
   );
 }
 
+void navigateTo(int index) {
+  switch (index) {
+    case 0:
+      break;
+
+    case 1:
+      manageCard();
+      break;
+
+    case 2:
+      seeAllActivities();
+      break;
+
+    case 3:
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text(
+            AppStrings.profileUnavailable,
+          ),
+        ),
+      );
+      break;
+  }
+}
   String getGreeting() {
     final hour = DateTime.now().hour;
 
@@ -101,7 +126,11 @@ void seeAllActivities() {
 Widget build(BuildContext context) {
   final theme = Theme.of(context);
   return Scaffold(
-      body: SafeArea(
+    bottomNavigationBar: DashboardNavigation(
+      selectedIndex: 0,
+      onDestinationSelected: navigateTo,
+    ),
+    body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.all(
             AppSpacing.screenPadding,

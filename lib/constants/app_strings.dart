@@ -33,4 +33,10 @@ class AppStrings {
   static const String failed = 'Failed';
   static const String cancelled = 'Cancelled';
   static const String activityUnavailable = 'Full activity history is not available yet.';
+
+  static const String home = 'Home';
+  static const String cards = 'Cards';
+  static const String activity = 'Activity';
+  static const String profile = 'Profile';
+  static const String profileUnavailable = 'Profile is not available yet.';
 }
