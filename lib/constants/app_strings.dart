@@ -14,4 +14,8 @@ class AppStrings {
   static const String hideBalance = 'Hide balance';
   static const String hiddenBalance = '••••••';
   static const String balanceHidden = 'Balance hidden';
+ 
+  static const String verifyIdentity = 'Verify your identity to unlock your card';
+  static const String start = 'Start';
+  static const String verificationUnavailable = 'Identity verification is not available yet.';
 }

@@ -4,6 +4,7 @@ import '../../constants/app_spacing.dart';
 import '../../constants/app_strings.dart';
 import 'widgets/dashboard_header.dart';
 import 'widgets/balance_card.dart';
+import 'widgets/verification_banner.dart';
 
 class DashboardScreen extends StatefulWidget {
   final VoidCallback onThemeChanged;
@@ -26,6 +27,16 @@ class _DashboardScreenState extends State<DashboardScreen> {
       isBalanceVisible = !isBalanceVisible;
     });
   }
+
+  void startVerification() {
+  ScaffoldMessenger.of(context).showSnackBar(
+    const SnackBar(
+      content: Text(
+        AppStrings.verificationUnavailable,
+      ),
+    ),
+  );
+}
 
   String getGreeting() {
     final hour = DateTime.now().hour;
@@ -64,7 +75,17 @@ class _DashboardScreenState extends State<DashboardScreen> {
               amount: '1,240.50',
               isBalanceVisible: isBalanceVisible,
               onVisibilityChanged: toggleBalanceVisibility,
+              
             ),
+            const SizedBox(height: AppSpacing.lg),
+
+            VerificationBanner(
+              onStart: startVerification,
+            ),
+
+            
+
+            
           ],
         ),
       ),
