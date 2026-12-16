@@ -1,0 +1,46 @@
+{
+  "customer": {
+    "firstName": "Rudo",
+    "lastName": "Moyo",
+    "initials": "RM",
+    "identityStatus": "notStarted"
+  },
+  "balance": {
+    "currency": "USD",
+    "amountInCents": 124050
+  },
+  "card": {
+    "name": "Wiremit Visa",
+    "lastFourDigits": "4417",
+    "expiryDate": "08/29",
+    "isInWallet": false
+  },
+  "activityCount": 1000,
+  "activitySeed": 42,
+  "activities": [
+    {
+      "recipient": "Tariro M",
+      "initials": "TM",
+      "date": "2026-12-16T09:12:00",
+      "currency": "USD",
+      "amountInCents": 10000,
+      "status": "pending"
+    },
+    {
+      "recipient": "Simba M",
+      "initials": "SM",
+      "date": "2026-12-15T14:30:00",
+      "currency": "USD",
+      "amountInCents": 25000,
+      "status": "paid"
+    },
+    {
+      "recipient": "Tendai N",
+      "initials": "TN",
+      "date": "2026-12-14T10:15:00",
+      "currency": "USD",
+      "amountInCents": 5000,
+      "status": "failed"
+    }
+  ]
+}

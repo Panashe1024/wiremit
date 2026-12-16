@@ -39,4 +39,13 @@ class AppStrings {
   static const String activity = 'Activity';
   static const String profile = 'Profile';
   static const String profileUnavailable = 'Profile is not available yet.';
+
+  static const String loadingDashboard = 'Loading your dashboard';
+  static const String dashboardLoadError = 'Unable to load your dashboard.';
+  static const String retry = 'Retry';
+  static const String noActivities = 'No recent activity';
+  static const String simulateDashboardFailure = 'Simulate dashboard failure';
+
+  static const String transactions = 'transactions';
+  static const String noTransactions = 'No transactions to display';
 }
